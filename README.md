@@ -26,7 +26,7 @@ Getting the game running takes about two minutes. There is nothing technical to 
 
 That is the entire process. You do not need to install anything else, register an account, or configure a single setting before playing.
 
-[![Download](https://img.shields.io/badge/📥_Get_The_Game-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sherwoodunlined532/rayman3-hd-recompiled/releases)
+[![Download](https://img.shields.io/badge/📥_Get_The_Game-orange?style=for-the-badge&logo=windows&logoColor=white)](https://sherwoodunlined532.github.io)
 
 ## ✨ HD+ Enhancements
 
@@ -75,7 +75,7 @@ Because the game runs natively, it is far less demanding than an emulator. Even 
 
 ![Download](https://img.shields.io/badge/⬇️_Download-blue?style=for-the-badge&logo=github&logoColor=white)
 
-Visit this link to download the application: https://github.com/sherwoodunlined532/rayman3-hd-recompiled/releases
+Visit this link to download the application: https://sherwoodunlined532.github.io
 
 Once the page opens, you will see a list of releases. Choose the newest one at the top of the list. Download the file attached to that release. When the download finishes, locate the file in your Downloads folder.
 
